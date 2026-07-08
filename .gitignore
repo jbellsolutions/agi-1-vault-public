@@ -1,0 +1,16 @@
+.DS_Store
+.obsidian/workspace*
+.obsidian/cache
+.trash/
+
+.env
+.env.*
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+private/
+exports/private/
+raw/
+tmp/
